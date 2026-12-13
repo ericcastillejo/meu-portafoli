@@ -1,0 +1,174 @@
+/* ===== GENERAL ===== */
+/* Tot el que hi ha dins de <body> */
+body {
+  font-family: Arial, sans-serif;   /* tipus de lletra */
+  background-color: #f7fcfd;        /* color de fons */
+  color: #12262c;                   /* color del text */
+  margin: 0;                        /* sense espai exterior */
+  line-height: 1.6;                 /* espai entre línies */
+}
+
+a {
+  color: #0b5f78;                   /* color dels enllaços */
+}
+
+/* Enllaç "Salta al contingut": està amagat fora de la pantalla
+   i només apareix quan fas servir el tabulador */
+.skip {
+  position: absolute;
+  left: -999px;
+}
+.skip:focus {
+  left: 10px;
+  background-color: black;
+  color: white;
+  padding: 10px;
+}
+
+/* ===== CAPÇALERA I MENÚ ===== */
+header {
+  background-color: #aadcec;        /* blau clar */
+  padding: 15px;                    /* espai per dins */
+  text-align: center;               /* text centrat */
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;                /* negreta */
+  color: #12262c;
+  text-decoration: none;            /* treu el subratllat */
+}
+
+nav ul {
+  list-style: none;                 /* treu els punts de la llista */
+  padding: 0;
+}
+
+nav li {
+  display: inline-block;            /* posa els enllaços un al costat de l'altre */
+  margin: 5px 10px;
+}
+
+nav a {
+  color: #12262c;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+/* ===== SECCIONS ===== */
+main {
+  width: 90%;                       /* ocupa el 90% de l'amplada */
+  max-width: 900px;                 /* però mai més de 900px */
+  margin: 0 auto;                   /* centra el contingut */
+}
+
+section {
+  padding: 40px 0;                  /* espai amunt i avall */
+  border-bottom: 1px solid #cccccc; /* línia de separació */
+}
+
+h1 {
+  font-size: 48px;
+}
+
+h2 {
+  font-size: 32px;
+}
+
+/* Les paraules en <strong> es veuen amb fons blau */
+strong {
+  background-color: #aadcec;
+}
+
+/* ===== BOTONS (enllaços amb forma de botó) ===== */
+.boto {
+  display: inline-block;
+  background-color: #12262c;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 20px;              /* cantonades rodones */
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* Quan passes el ratolí per sobre */
+.boto:hover {
+  background-color: #0b5f78;
+}
+
+/* ===== DADES PERSONALS ===== */
+.dades dt {
+  font-weight: bold;                /* l'etiqueta (Nom, Estudis...) en negreta */
+}
+
+.dades dd {
+  margin-left: 0;
+  margin-bottom: 10px;
+}
+
+/* ===== HABILITATS ===== */
+.habilitat {
+  margin-bottom: 15px;
+}
+
+progress {
+  width: 100%;                      /* la barra ocupa tot l'ample */
+}
+
+/* ===== FILTRES ===== */
+.filtres button {
+  font-size: 16px;
+  padding: 8px 16px;
+  margin: 5px;
+  border: 2px solid #12262c;        /* vora */
+  background-color: white;
+  border-radius: 20px;
+  cursor: pointer;                  /* el ratolí es converteix en una mà */
+}
+
+/* Botó del filtre que està seleccionat */
+.filtres button[aria-pressed="true"] {
+  background-color: #12262c;
+  color: white;
+}
+
+/* ===== PROJECTES (targetes) ===== */
+.targeta {
+  display: inline-block;            /* les targetes es posen una al costat de l'altra */
+  width: 270px;
+  vertical-align: top;
+  background-color: white;
+  border: 2px solid #12262c;
+  border-radius: 10px;
+  padding: 15px;
+  margin: 10px;
+}
+
+.etiqueta {
+  background-color: #aadcec;
+  padding: 2px 10px;
+  border-radius: 20px;
+  font-size: 14px;
+}
+
+/* IMPORTANT: això fa que el filtre pugui amagar les targetes. No ho esborris! */
+.targeta[hidden] {
+  display: none;
+}
+
+/* ===== FORMACIÓ ===== */
+.formacio {
+  list-style: none;                 /* sense punts */
+  border-left: 4px solid #aadcec;   /* línia blava a l'esquerra */
+  padding-left: 20px;
+}
+
+.formacio li {
+  margin-bottom: 20px;
+}
+
+/* ===== PEU DE PÀGINA ===== */
+footer {
+  text-align: center;
+  padding: 30px;
+}
