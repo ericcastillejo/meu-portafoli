@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Èric | Estudiant de desenvolupament web</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="portafoli.css">
+</head>
+<body>
+  <a class="skip" href="#principal">Salta al contingut</a>
+
+  <header>
+    <div class="menu">
+      <a class="logo" href="#inici">Èric.</a>
+      <nav aria-label="Navegació principal">
+        <ul>
+          <li><a href="#sobre-mi">Sobre mi</a></li>
+          <li><a href="#habilitats">Habilitats</a></li>
+          <li><a href="#projectes">Projectes</a></li>
+          <li><a href="#formacio">Formació</a></li>
+          <li><a href="#contacte">Contacte</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="principal">
+
+    <section id="inici" class="portada">
+      <img class="foto-perfil" src="FOTO_perfil.jpeg" alt="Retrat d'Èric Castillejo Teixell">
+      <h1>Hola, em dic <strong>Èric</strong>.</h1>
+      <p>Sóc estudiant de <strong>desenvolupament web</strong> i m'agrada crear pàgines clares, útils i accessibles.</p>
+      <a class="boto" href="#projectes">Mira els meus projectes</a>
+    </section>
+
+    <section id="sobre-mi">
+      <h2>Sobre <strong>mi</strong></h2>
+      <dl class="dades">
+        <dt>Nom</dt><dd>Èric Castillejo Teixell</dd>
+        <dt>Ubicació</dt><dd>Reus</dd>
+        <dt>Estudis</dt><dd>Desenvolupament web i programació</dd>
+        <dt>Idiomes</dt><dd>Català, castellà i anglès</dd>
+        <dt>Correu</dt><dd><a href="mailto:ericcastillejoteixell@gmail.com">ericcastillejoteixell@gmail.com</a></dd>
+      </dl>
+      <div class="presentacio">
+        <p class="presentacio-intro">Em dic Èric i m'apassiona tot el que té a veure amb la tecnologia i crear coses des de zero.</p>
+        <div class="presentacio-blocs">
+          <div class="presentacio-bloc">
+            <h3>Programar</h3>
+            <p>El que més m'agrada és programar i veure com una idea cobra vida, ja sigui desenvolupant aplicacions web o muntant els meus propis jocs multijugador per a navegador.</p>
+          </div>
+          <div class="presentacio-bloc">
+            <h3>Aficions</h3>
+            <p>Fora de les pantalles, gaudeixo molt seguint el futbol europeu, anant al cinema i desconnectant amb bons plans i sèries o videojocs.</p>
+          </div>
+          <div class="presentacio-bloc">
+            <h3>Objectius</h3>
+            <p>A nivell d'aprenentatge, el meu objectiu principal és continuar aprofundint en el desenvolupament web i aprendre tot el necessari per poder construir projectes complets i sòlids.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="habilitats">
+      <h2>Les meves <strong>habilitats</strong></h2>
+
+      <div class="habilitat">
+        <p>HTML i CSS</p>
+        <progress value="90" max="100" aria-label="HTML i CSS: 90 per cent"></progress>
+      </div>
+      <div class="habilitat">
+        <p>Java</p>
+        <progress value="70" max="100" aria-label="Java: 70 per cent"></progress>
+      </div>
+      <div class="habilitat">
+        <p>Laravel / PHP</p>
+        <progress value="65" max="100" aria-label="Laravel i PHP: 65 per cent"></progress>
+      </div>
+      <div class="habilitat">
+        <p>Oracle SQL i PL/SQL</p>
+        <progress value="65" max="100" aria-label="Oracle SQL i PL/SQL: 65 per cent"></progress>
+      </div>
+      <div class="habilitat">
+        <p>WordPress</p>
+        <progress value="80" max="100" aria-label="WordPress: 80 per cent"></progress>
+      </div>
+      <div class="habilitat">
+        <p>Docker i Linux</p>
+        <progress value="55" max="100" aria-label="Docker i Linux: 55 per cent"></progress>
+      </div>
+    </section>
+
+    <section id="projectes">
+      <h2>Projectes</h2>
+
+      <div class="filtres" role="group" aria-label="Filtra els projectes per categoria">
+        <button type="button" data-filtre="tots" aria-pressed="true">Tots</button>
+        <button type="button" data-filtre="web" aria-pressed="false">Web</button>
+        <button type="button" data-filtre="backend" aria-pressed="false">Backend</button>
+        <button type="button" data-filtre="bd" aria-pressed="false">Bases de dades</button>
+        <button type="button" data-filtre="sistemes" aria-pressed="false">Sistemes</button>
+      </div>
+
+      <p id="comptador" role="status" aria-live="polite"></p>
+
+      <div class="targetes">
+
+        <article class="targeta" data-cat="web">
+          <span class="etiqueta">Web</span>
+          <h3>Portafolis personal</h3>
+          <p>Aquesta mateixa pàgina, feta amb HTML, CSS i JavaScript.</p>
+          <p><small>HTML · CSS · JavaScript</small></p>
+        </article>
+
+        <article class="targeta" data-cat="backend">
+          <span class="etiqueta">Backend</span>
+          <h3>Aplicació amb Laravel</h3>
+          <p>Aplicació web amb rutes, controladors, vistes i base de dades.</p>
+          <p><small>Laravel · PHP</small></p>
+        </article>
+
+        <article class="targeta" data-cat="backend">
+          <span class="etiqueta">Backend</span>
+          <h3>Llista de la compra - Dev Challenge 3</h3>
+          <p>Aplicació web amb rutes, controladors, vistes i base de dades.</p>
+          <p><small>Laravel </small></p>
+          <p><a class="enllac-projecte" href="https://lista-compra-polmapa.wasmer.app/listas">Llista de la compra</a></p>
+        </article>
+
+        <article class="targeta" data-cat="web">
+          <span class="etiqueta">Web</span>
+          <h3>Joc - Dev Challenge 3</h3>
+          <p>Joc web amb client a public, servidor a server i codi compartit a shared.</p>
+          <p><small>JavaScript · Node.js</small></p>
+          <p><a class="enllac-projecte" href="https://camina-o-aparta.onrender.com">Joc - Camina o aparta</a></p>
+        </article>
+
+        <article class="targeta" data-cat="backend">
+          <span class="etiqueta">Backend</span>
+          <h3>Programes en Java</h3>
+          <p>Exercicis i aplicació orientada a objectes feta durant el curs.</p>
+          <p><small>Java</small></p>
+        </article>
+
+        <article class="targeta" data-cat="bd">
+          <span class="etiqueta">Bases de dades</span>
+          <h3>Oracle SQL i PL/SQL</h3>
+          <p>Taules, consultes i procediments emmagatzemats.</p>
+          <p><small>Oracle · SQL · PL/SQL</small></p>
+        </article>
+
+        <article class="targeta" data-cat="sistemes">
+          <span class="etiqueta">Sistemes</span>
+          <h3>Servidor web amb Docker</h3>
+          <p>Servidor Debian en una màquina virtual amb Docker i Portainer.</p>
+          <p><small>Debian · Docker · Portainer</small></p>
+        </article>
+      </div>
+    </section>
+
+    <section id="formacio">
+      <h2>Formació i <strong>certificats</strong></h2>
+      <ul class="formacio">
+        <li>
+          <strong>2023 - 2025</strong><br>
+          Batchillerat Científic Tecnològic<br>
+          Institut Salvador Vilaseca
+        </li>
+        <li>
+          <strong>2025 - actualitat</strong><br>
+          Cicle formatiu de Desenvolupament d'Aplicacions Web<br>
+          Institut Baix Camp
+        </li>
+      </ul>
+    </section>
+
+    <section id="contacte">
+      <h2>Parlem <strong>junts</strong></h2>
+      <p>Si vols posar-te en contacte amb mi:</p>
+      <a class="boto" >641 59 69 61</a>
+      <a class="boto" href="www.linkedin.com/in/èric-castillejo-teixell-5544703a9">LinkedIn</a>
+      <a class="boto" href="https://cv-eric-castillejo-teixell.vercel.app/">Currículum</a>
+    </section>
+
+  </main>
+
+  <footer>2026 Èric</footer>
+
+  <script src="portafoli.js"></script>
+</body>
+</html>
